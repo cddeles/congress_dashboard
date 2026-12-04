@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T07:56:01Z",
+  "generatedAt": "2026-12-04T20:50:45Z",
   "congress": {
     "number": 119,
     "startYear": 2025,
     "endYear": 2027,
     "ordinal": "119th"
   },
-  "memberCount": 540,
+  "memberCount": 539,
   "committeeCount": 49,
   "officialCommitteeCount": 236,
   "officialCommittees": [
@@ -3814,7 +3814,7 @@
   "committeeAssignmentCount": 3915,
   "leadershipCount": 27,
   "stats": {
-    "houseMembers": 439,
+    "houseMembers": 438,
     "senators": 101,
     "nonVoting": 0
   },
@@ -3828,11 +3828,11 @@
   },
   "sourceHeaders": {
     "congressApiRateLimit": "20000",
-    "congressApiRateRemaining": "19999",
-    "congressApiCommitteeRateRemaining": "19997",
+    "congressApiRateRemaining": "19998",
+    "congressApiCommitteeRateRemaining": "19999",
     "supplementalLastModified": {
-      "legislators": "Wed, 02 Dec 2026 19:24:00 GMT",
-      "committees": "Wed, 02 Dec 2026 19:24:02 GMT",
+      "legislators": "Wed, 02 Dec 2026 19:24:02 GMT",
+      "committees": "Wed, 02 Dec 2026 19:24:00 GMT",
       "committee_membership": "Wed, 02 Dec 2026 19:24:02 GMT"
     }
   },
@@ -21201,94 +21201,6 @@
       "bio": {
         "gender": "M",
         "birthday": "1976-02-26"
-      },
-      "voting": true
-    },
-    {
-      "id": "G000585",
-      "name": "Jimmy Gomez",
-      "first": "Jimmy",
-      "last": "Gomez",
-      "chamber": "House",
-      "type": "rep",
-      "party": "Democratic",
-      "caucus": "",
-      "state": "CA",
-      "stateName": "California",
-      "district": 34,
-      "class": null,
-      "start": "2025-01-03",
-      "serviceStart": "2017-07-11",
-      "end": "2027-01-03",
-      "years": 9.399234754991546,
-      "url": "https://gomez.house.gov",
-      "office": "506 Cannon House Office Building",
-      "phone": "202-225-6235",
-      "fax": "",
-      "contact": "",
-      "committees": [
-        {
-          "committeeId": "HSWM",
-          "party": "minority",
-          "rank": 16,
-          "title": "",
-          "name": "House Committee on Ways and Means",
-          "chamber": "House",
-          "url": "https://waysandmeans.house.gov/"
-        },
-        {
-          "committeeId": "HLIG",
-          "party": "minority",
-          "rank": 9,
-          "title": "",
-          "name": "House Permanent Select Committee on Intelligence",
-          "chamber": "House",
-          "url": "https://intelligence.house.gov/"
-        },
-        {
-          "committeeId": "HSWM05",
-          "party": "minority",
-          "rank": 5,
-          "title": "",
-          "name": "HSWM05",
-          "chamber": "House",
-          "url": ""
-        },
-        {
-          "committeeId": "HSWM03",
-          "party": "minority",
-          "rank": 5,
-          "title": "",
-          "name": "HSWM03",
-          "chamber": "House",
-          "url": ""
-        },
-        {
-          "committeeId": "HLIG01",
-          "party": "minority",
-          "rank": 1,
-          "title": "Ranking Member",
-          "name": "HLIG01",
-          "chamber": "House",
-          "url": ""
-        },
-        {
-          "committeeId": "HLIG06",
-          "party": "minority",
-          "rank": 4,
-          "title": "",
-          "name": "HLIG06",
-          "chamber": "House",
-          "url": ""
-        }
-      ],
-      "leadership": [
-        "Ranking Member · HLIG01"
-      ],
-      "photo": "https://www.congress.gov/img/member/115_rp_ca_34_gomez_jimmy_200.jpg",
-      "bio": {
-        "birthday": "1974-11-25",
-        "gender": "M"
       },
       "voting": true
     },
