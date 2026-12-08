@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:59:54Z",
+  "generatedAt": "2026-12-08T18:26:18Z",
   "congress": {
     "number": 119,
     "startYear": 2025,
@@ -3833,7 +3833,7 @@
     "supplementalLastModified": {
       "legislators": "Wed, 02 Dec 2026 19:24:00 GMT",
       "committees": "Wed, 02 Dec 2026 19:24:00 GMT",
-      "committee_membership": "Wed, 02 Dec 2026 19:24:00 GMT"
+      "committee_membership": "Wed, 02 Dec 2026 19:24:02 GMT"
     }
   },
   "members": [
