@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T08:33:47Z",
+  "generatedAt": "2026-12-16T21:04:03Z",
   "congress": {
     "number": 119,
     "startYear": 2025,
     "endYear": 2027,
     "ordinal": "119th"
   },
-  "memberCount": 537,
+  "memberCount": 538,
   "committeeCount": 49,
   "officialCommitteeCount": 236,
   "officialCommittees": [
@@ -3815,7 +3815,7 @@
   "leadershipCount": 27,
   "stats": {
     "houseMembers": 438,
-    "senators": 99,
+    "senators": 100,
     "nonVoting": 0
   },
   "sources": {
@@ -3828,8 +3828,8 @@
   },
   "sourceHeaders": {
     "congressApiRateLimit": "20000",
-    "congressApiRateRemaining": "19998",
-    "congressApiCommitteeRateRemaining": "19997",
+    "congressApiRateRemaining": "19999",
+    "congressApiCommitteeRateRemaining": "19999",
     "supplementalLastModified": {
       "legislators": "Tue, 15 Dec 2026 18:42:04 GMT",
       "committees": "Tue, 15 Dec 2026 18:42:04 GMT",
@@ -8407,6 +8407,37 @@
       "bio": {
         "gender": "F",
         "birthday": "1982-02-02"
+      },
+      "voting": true
+    },
+    {
+      "id": "B000944",
+      "name": "Sherrod Brown",
+      "first": "Sherrod",
+      "last": "Brown",
+      "chamber": "Senate",
+      "type": "sen",
+      "party": "Democratic",
+      "caucus": "",
+      "state": "OH",
+      "stateName": "Ohio",
+      "district": null,
+      "class": 3,
+      "start": "2026-12-15",
+      "serviceStart": "2026-12-15",
+      "end": "2029-01-03",
+      "years": 0.002737907006988508,
+      "url": "https://www.congress.gov/member/B000944",
+      "office": "",
+      "phone": "",
+      "fax": "",
+      "contact": "",
+      "committees": [],
+      "leadership": [],
+      "photo": "https://www.congress.gov/img/member/3b22e5443f6ef7a097b9a665568e0cf9_200.jpg",
+      "bio": {
+        "birthday": "1952-11-09",
+        "gender": "M"
       },
       "voting": true
     },
