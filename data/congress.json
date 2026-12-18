@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:23:15Z",
+  "generatedAt": "2026-12-18T12:45:24Z",
   "congress": {
     "number": 119,
     "startYear": 2025,
@@ -3829,10 +3829,10 @@
   "sourceHeaders": {
     "congressApiRateLimit": "20000",
     "congressApiRateRemaining": "19999",
-    "congressApiCommitteeRateRemaining": "19998",
+    "congressApiCommitteeRateRemaining": "19999",
     "supplementalLastModified": {
-      "legislators": "Thu, 17 Dec 2026 13:49:13 GMT",
-      "committees": "Thu, 17 Dec 2026 13:49:21 GMT",
+      "legislators": "Thu, 17 Dec 2026 13:49:21 GMT",
+      "committees": "Thu, 17 Dec 2026 13:49:13 GMT",
       "committee_membership": "Thu, 17 Dec 2026 13:49:13 GMT"
     }
   },
