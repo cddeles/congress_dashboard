@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:24:47Z",
+  "generatedAt": "2026-12-20T21:36:56Z",
   "congress": {
     "number": 119,
     "startYear": 2025,
@@ -3828,7 +3828,7 @@
   },
   "sourceHeaders": {
     "congressApiRateLimit": "20000",
-    "congressApiRateRemaining": "19999",
+    "congressApiRateRemaining": "19998",
     "congressApiCommitteeRateRemaining": "19999",
     "supplementalLastModified": {
       "legislators": "Thu, 17 Dec 2026 13:49:13 GMT",
