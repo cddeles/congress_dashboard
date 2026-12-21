@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:40:32Z",
+  "generatedAt": "2026-12-21T15:21:21Z",
   "congress": {
     "number": 119,
     "startYear": 2025,
@@ -3832,7 +3832,7 @@
     "congressApiCommitteeRateRemaining": "19998",
     "supplementalLastModified": {
       "legislators": "Thu, 17 Dec 2026 13:49:13 GMT",
-      "committees": "Thu, 17 Dec 2026 13:49:13 GMT",
+      "committees": "Thu, 17 Dec 2026 13:49:21 GMT",
       "committee_membership": "Thu, 17 Dec 2026 13:49:13 GMT"
     }
   },
