@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:00:02Z",
+  "generatedAt": "2026-12-22T23:06:36Z",
   "congress": {
     "number": 119,
     "startYear": 2025,
@@ -3811,7 +3811,7 @@
       "url": "https://api.congress.gov/v3/committee/house/hsru00?format=json"
     }
   ],
-  "committeeAssignmentCount": 3898,
+  "committeeAssignmentCount": 3885,
   "leadershipCount": 27,
   "stats": {
     "houseMembers": 438,
@@ -3829,11 +3829,11 @@
   "sourceHeaders": {
     "congressApiRateLimit": "20000",
     "congressApiRateRemaining": "19999",
-    "congressApiCommitteeRateRemaining": "19999",
+    "congressApiCommitteeRateRemaining": "19998",
     "supplementalLastModified": {
-      "legislators": "Thu, 17 Dec 2026 13:49:13 GMT",
-      "committees": "Thu, 17 Dec 2026 13:49:13 GMT",
-      "committee_membership": "Thu, 17 Dec 2026 13:49:13 GMT"
+      "legislators": "Tue, 22 Dec 2026 20:34:56 GMT",
+      "committees": "Tue, 22 Dec 2026 20:34:56 GMT",
+      "committee_membership": "Tue, 22 Dec 2026 20:34:56 GMT"
     }
   },
   "members": [
@@ -7415,7 +7415,7 @@
     },
     {
       "id": "B000825",
-      "name": "Lauren Opal Boebert",
+      "name": "Lauren Boebert",
       "first": "Lauren",
       "last": "Boebert",
       "chamber": "House",
@@ -7426,88 +7426,19 @@
       "stateName": "Colorado",
       "district": 4,
       "class": null,
-      "start": "2025-01-03",
+      "start": "2021-01-03",
       "serviceStart": "2021-01-03",
-      "end": "2027-01-03",
+      "end": "",
       "years": 5.965899368227958,
-      "url": "https://boebert.house.gov",
-      "office": "1713 Longworth House Office Building",
-      "phone": "202-225-4761",
+      "url": "https://www.congress.gov/member/B000825",
+      "office": "",
+      "phone": "",
       "fax": "",
       "contact": "",
-      "committees": [
-        {
-          "committeeId": "HSII",
-          "party": "majority",
-          "rank": 10,
-          "title": "",
-          "name": "House Committee on Natural Resources",
-          "chamber": "House",
-          "url": "https://naturalresources.house.gov/"
-        },
-        {
-          "committeeId": "HSGO",
-          "party": "majority",
-          "rank": 18,
-          "title": "",
-          "name": "House Committee on Oversight and Government Reform",
-          "chamber": "House",
-          "url": "https://oversight.house.gov/"
-        },
-        {
-          "committeeId": "HSII15",
-          "party": "majority",
-          "rank": 2,
-          "title": "Vice Chair",
-          "name": "HSII15",
-          "chamber": "House",
-          "url": ""
-        },
-        {
-          "committeeId": "HSII13",
-          "party": "majority",
-          "rank": 6,
-          "title": "",
-          "name": "HSII13",
-          "chamber": "House",
-          "url": ""
-        },
-        {
-          "committeeId": "HSGO05",
-          "party": "majority",
-          "rank": 6,
-          "title": "",
-          "name": "HSGO05",
-          "chamber": "House",
-          "url": ""
-        },
-        {
-          "committeeId": "HSGO33",
-          "party": "majority",
-          "rank": 6,
-          "title": "",
-          "name": "HSGO33",
-          "chamber": "House",
-          "url": ""
-        },
-        {
-          "committeeId": "HSGO16",
-          "party": "majority",
-          "rank": 6,
-          "title": "",
-          "name": "HSGO16",
-          "chamber": "House",
-          "url": ""
-        }
-      ],
-      "leadership": [
-        "Vice Chair · HSII15"
-      ],
+      "committees": [],
+      "leadership": [],
       "photo": "https://www.congress.gov/img/member/b000825_200.jpg",
-      "bio": {
-        "gender": "F",
-        "birthday": "1986-12-15"
-      },
+      "bio": {},
       "voting": true
     },
     {
