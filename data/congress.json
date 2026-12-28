@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T06:32:55Z",
+  "generatedAt": "2026-12-28T22:28:19Z",
   "congress": {
     "number": 119,
     "startYear": 2025,
     "endYear": 2027,
     "ordinal": "119th"
   },
-  "memberCount": 538,
+  "memberCount": 537,
   "committeeCount": 49,
   "officialCommitteeCount": 236,
   "officialCommittees": [
@@ -3814,7 +3814,7 @@
   "committeeAssignmentCount": 3885,
   "leadershipCount": 27,
   "stats": {
-    "houseMembers": 438,
+    "houseMembers": 437,
     "senators": 100,
     "nonVoting": 0
   },
@@ -3829,10 +3829,10 @@
   "sourceHeaders": {
     "congressApiRateLimit": "20000",
     "congressApiRateRemaining": "19999",
-    "congressApiCommitteeRateRemaining": "19998",
+    "congressApiCommitteeRateRemaining": "19999",
     "supplementalLastModified": {
       "legislators": "Tue, 22 Dec 2026 20:34:56 GMT",
-      "committees": "Tue, 22 Dec 2026 20:34:54 GMT",
+      "committees": "Tue, 22 Dec 2026 20:34:56 GMT",
       "committee_membership": "Tue, 22 Dec 2026 20:34:54 GMT"
     }
   },
@@ -7411,34 +7411,6 @@
         "birthday": "1946-02-13",
         "gender": "M"
       },
-      "voting": true
-    },
-    {
-      "id": "B000825",
-      "name": "Lauren Boebert",
-      "first": "Lauren",
-      "last": "Boebert",
-      "chamber": "House",
-      "type": "rep",
-      "party": "Republican",
-      "caucus": "",
-      "state": "CO",
-      "stateName": "Colorado",
-      "district": 4,
-      "class": null,
-      "start": "2021-01-03",
-      "serviceStart": "2021-01-03",
-      "end": "",
-      "years": 5.982326810269889,
-      "url": "https://www.congress.gov/member/B000825",
-      "office": "",
-      "phone": "",
-      "fax": "",
-      "contact": "",
-      "committees": [],
-      "leadership": [],
-      "photo": "https://www.congress.gov/img/member/b000825_200.jpg",
-      "bio": {},
       "voting": true
     },
     {
